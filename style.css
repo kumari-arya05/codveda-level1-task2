@@ -1,0 +1,344 @@
+/* =========================
+   BASIC RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+nav {
+    background-color: #1f2937;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h2 {
+    font-size: 28px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+
+/* =========================
+   ALL SECTIONS
+========================= */
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+#home {
+    min-height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #f8fafc
+    );
+}
+
+#home h1 {
+    font-size: 50px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+
+    animation: fadeIn 1.5s ease;
+}
+
+#home h2 {
+    font-size: 25px;
+    color: #374151;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 18px;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+section h2 {
+    font-size: 35px;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+#about {
+    background-color: #f5f7fa;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills {
+    background-color: white;
+}
+
+#skills p {
+    display: inline-block;
+
+    background-color: #1e3a8a;
+    color: white;
+
+    padding: 12px 20px;
+    margin: 8px;
+
+    border-radius: 25px;
+
+    transition: transform 0.3s;
+}
+
+#skills p:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects {
+    background-color: #eef2ff;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 25px;
+    flex-wrap: wrap;
+
+    margin-top: 30px;
+}
+
+
+/* Project Card */
+
+.project-card {
+    background-color: white;
+
+    width: 300px;
+
+    padding: 30px 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s ease;
+}
+
+
+/* Project Hover */
+
+.project-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Project Title */
+
+.project-card h3 {
+    color: #1e3a8a;
+
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+
+/* Project Description */
+
+.project-card p {
+    color: #555;
+
+    font-size: 16px;
+
+    margin-bottom: 20px;
+}
+
+
+/* Technology */
+
+.project-card span {
+    display: inline-block;
+
+    background-color: #1e3a8a;
+    color: white;
+
+    padding: 7px 15px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact {
+    background-color: white;
+}
+
+#contact p {
+    margin: 10px;
+    font-size: 17px;
+}
+
+#contact a {
+    color: #1e3a8a;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #60a5fa;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #1f2937;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 38px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
